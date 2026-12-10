@@ -7,7 +7,7 @@ Based on the [Flashcards](https://roadmap.sh/projects/flash-cards) project speci
 ## Features (Planned & Implemented)
 
 - [x] Project setup with Vite, React, TypeScript, and Bootstrap 5
-- [ ] Predefined deck of programming flashcards (question & answer)
+- [x] Predefined deck of programming flashcards (question & answer)
 - [ ] Single-card view with flip toggle to reveal the answer
 - [ ] Dynamic progress bar and card counter
 - [ ] Simple navigation (Previous / Next) with boundary controls
