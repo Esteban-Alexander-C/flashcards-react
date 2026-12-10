@@ -1,0 +1,10 @@
+.flashcard-container {
+  min-height: 280px;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.flashcard-container:hover {
+  transform: translateY(-2px);
+}
