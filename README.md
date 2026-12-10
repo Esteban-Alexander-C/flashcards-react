@@ -4,6 +4,10 @@ A component-based flashcard web application built with React, TypeScript, and Bo
 
 Based on the [Flashcards](https://roadmap.sh/projects/flash-cards) project specification from roadmap.sh.
 
+## Live Demo
+
+[View Live Application](https://esteban-alexander-c.github.io/flashcards-react/)
+
 ## Features (Planned & Implemented)
 
 - [x] Project setup with Vite, React, TypeScript, and Bootstrap 5
