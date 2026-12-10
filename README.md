@@ -1,75 +1,39 @@
-# React + TypeScript + Vite
+# Flashcards App (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A component-based flashcard web application built with React, TypeScript, and Bootstrap 5 to study and review technical concepts (JavaScript, React, and TypeScript).
 
-Currently, two official plugins are available:
+Based on the [Flashcards](https://roadmap.sh/projects/flash-cards) project specification from roadmap.sh.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features (Planned & Implemented)
 
-## React Compiler
+- [x] Project setup with Vite, React, TypeScript, and Bootstrap 5
+- [ ] Predefined deck of programming flashcards (question & answer)
+- [ ] Single-card view with flip toggle to reveal the answer
+- [ ] Dynamic progress bar and card counter
+- [ ] Simple navigation (Previous / Next) with boundary controls
+- [ ] Form to create custom flashcards (Planned)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- **Library:** React (TypeScript)
+- **Build Tool:** Vite
+- **Styling:** Bootstrap 5 & CSS3
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Local Setup
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+1. Clone the repository and enter the project folder:
+   ```bash
+   git clone [https://github.com/Esteban-Alexander-C/flashcards-react.git](https://github.com/Esteban-Alexander-C/flashcards-react.git)
+   cd flashcards-react
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+2.  Install dependencies
+    ```bash
+    npm install
+    ```
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+3.  Run the development server
+    ```bash
+    npm run dev
+    ```
 
-```
-
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+4.  Open http://localhost:5173/ in your browser
